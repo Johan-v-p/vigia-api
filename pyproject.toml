@@ -1,7 +1,7 @@
 [project]
 name = "vigia-api"
 version = "0.1.0"
-description = "Add your description here"
+description = "Vigia monitorea tus servicios en tiempo real para dectetar caidas imprevistas"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
