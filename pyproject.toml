@@ -4,4 +4,7 @@ version = "0.1.0"
 description = "Vigia monitorea tus servicios en tiempo real para dectetar caidas imprevistas"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastapi>=0.162.7",
+    "uvicorn>=0.54.0",
+]
