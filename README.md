@@ -22,7 +22,7 @@ Es una API construida con FastAPI, pensada como proyecto de aprendizaje de backe
 Requisitos: tener `uv` y Git instalados.
 
 ```bash
-git clone https://github.com/TU-USUARIO/vigia-api.git
+git clone https://github.com/johan-v-p/vigia-api.git
 cd vigia-api
 uv sync
 uv run uvicorn vigia.main:app --reload
