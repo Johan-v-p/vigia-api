@@ -1,7 +1,7 @@
 [project]
 name = "vigia-api"
 version = "0.1.0"
-description = "Vigia monitorea tus servicios en tiempo real para dectetar caidas imprevistas"
+description = "Monitor de salud de servicios web: revisa tus URLs periódicamente y avisa cuando caen o se recuperan"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
